@@ -153,7 +153,7 @@ export function LeftProjects(
                 <div className="mt-4 pt-3 border-t border-[#374151] flex items-center justify-between text-[11px] font-skyrim-serif tracking-[0.18em] text-[#9ca3af]">
                   <span>ARTIFACTS FORGED: {INVENTORY_PROJECTS.length}</span>
                   <span>
-                    CARRY WEIGHT <span className="text-[#e5e7eb]">20.6 / 350</span>
+                    CARRY WEIGHT <span className="text-[#e5e7eb]">6.3 / 350</span>
                   </span>
                 </div>
               </div>
@@ -234,18 +234,33 @@ export function LeftProjects(
 
                 {/* Action Buttons */}
                 <div className="flex flex-wrap items-center justify-end gap-3 mt-6 pt-4 border-t border-[#374151]/70">
-                  <a
-                    href={activeProject.repoUrl}
-                    target="_blank"
-                    onClick={(e) => {
-                      e.preventDefault();
-                      playMenuTick();
-                    }}
-                    className="flex items-center gap-2 px-4 py-2 bg-[#11151c] border border-[#4b5563] hover:border-[#e5e7eb] font-skyrim-serif text-xs tracking-[0.2em] text-[#e5e7eb] uppercase transition-colors"
-                  >
-                    <IconBrandGithub size={14} stroke={1.75}/>
-                    <span>VIEW SOURCE</span>
-                  </a>
+                  
+                  {
+                    activeProject.disableRepo ? (
+                    <button
+                      type="button"
+                      disabled
+                      aria-disabled="true"
+                      className="flex items-center gap-2 px-4 py-2 bg-[#11151c]/50 border border-[#4b5563]/40 font-skyrim-serif text-xs tracking-[0.2em] text-[#e5e7eb]/40 uppercase cursor-not-allowed opacity-60"
+                    >
+                      {/* <IconBrandGithub size={14} stroke={1.75} /> */}
+                      <span>{activeProject.repoUrl}</span>
+                    </button>
+                  ) : (
+                    <a
+                      href={activeProject.repoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={(e) => {
+                        e.preventDefault();
+                        playMenuTick();
+                      }}
+                      className="flex items-center gap-2 px-4 py-2 bg-[#11151c] border border-[#4b5563] hover:border-[#e5e7eb] font-skyrim-serif text-xs tracking-[0.2em] text-[#e5e7eb] uppercase transition-colors"
+                    >
+                      <IconBrandGithub size={14} stroke={1.75} />
+                      <span>VIEW SOURCE</span>
+                    </a>
+                  )}
                   {
                     activeProject.demoUrl == '#demo-spatial' && 
                     <a
@@ -258,34 +273,33 @@ export function LeftProjects(
                       <span>THIS WEBPAGE</span>
                     </a>
                   }
-                  {
-                    activeProject.demoUrl != '#demo-spatial' &&
-                    <a
-                      href={activeProject.demoUrl}
-                      target="_blank"
-                      onClick={(e) => {
-                        e.preventDefault();
-                        playMenuTick();
-                      }}
-                      className="flex items-center gap-2 px-5 py-2 bg-[#d4af37]/15 border border-[#d4af37] hover:bg-[#d4af37] hover:text-[#090b0e] font-skyrim-serif text-xs font-bold tracking-[0.2em] text-[#d4af37] uppercase transition-colors"
-                    >
-                      <ExternalLink className="w-3.5 h-3.5" />
-                      <span>INSPECT LIVE DEMO</span>
-                    </a>
-                  } 
-                  {/* 
-                  <a
-                    href={activeProject.demoUrl}
-                    onClick={(e) => {
-                      e.preventDefault();
-                      playMenuTick();
-                    }}
-                    className="flex items-center gap-2 px-5 py-2 bg-[#d4af37]/15 border border-[#d4af37] hover:bg-[#d4af37] hover:text-[#090b0e] font-skyrim-serif text-xs font-bold tracking-[0.2em] text-[#d4af37] uppercase transition-colors"
-                  >
-                    <ExternalLink className="w-3.5 h-3.5" />
-                    <span>INSPECT LIVE DEMO</span>
-                  </a> 
-                  */}
+                  {activeProject.demoUrl !== '#demo-spatial' && (
+                    activeProject.disableDemo ? (
+                      <button
+                        type="button"
+                        disabled
+                        aria-disabled="true"
+                        className="flex items-center gap-2 px-5 py-2 bg-[#d4af37]/5 border border-[#d4af37]/30 font-skyrim-serif text-xs font-bold tracking-[0.2em] text-[#d4af37]/40 uppercase cursor-not-allowed opacity-60"
+                      >
+                        <ExternalLink className="w-3.5 h-3.5" />
+                        <span>DEMO UNAVAILABLE</span>
+                      </button>
+                    ) : (
+                      <a
+                        href={activeProject.demoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={(e) => {
+                          e.preventDefault();
+                          playMenuTick();
+                        }}
+                        className="flex items-center gap-2 px-5 py-2 bg-[#d4af37]/15 border border-[#d4af37] hover:bg-[#d4af37] hover:text-[#090b0e] font-skyrim-serif text-xs font-bold tracking-[0.2em] text-[#d4af37] uppercase transition-colors"
+                      >
+                        <ExternalLink className="w-3.5 h-3.5" />
+                        <span>INSPECT LIVE DEMO</span>
+                      </a>
+                    )
+                  )}
                 </div>
               </div>
             </div>

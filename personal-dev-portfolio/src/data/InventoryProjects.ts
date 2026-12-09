@@ -4,29 +4,10 @@
 
 export const INVENTORY_PROJECTS = [
   {
-    id: 'glyph-scribe',
-    name: 'GlyphScribe Optical Digitizer',
-    category: 'SYSTEMS',
-    weight: '2.4',
-    value: '1,950',
-    tier: 'ELVEN SCROLL',
-    emblemType: 'crystal',
-    lore: 'An optical transcription artifact forged in Python to decipher physical parchment into clean digital script. Channels a custom text classifier fine-tuned on open-source corpora to parse photographed documents and bind the extracted runes into portable text files.',
-    enchantments: [
-      'Fortify Python Vision & Classification +88',
-      'Fine-Tuned Open-Source Corpus Lore',
-      'Photographed Page Capture Ward',
-      'Clean Plain-Text Scroll Export'
-    ],
-    stats: { performance: 82, scale: 78, complexity: 85 },
-    demoUrl: '#demo-glyphscribe',
-    repoUrl: '#repo-glyphscribe'
-  },
-  {
     id: 'spatial-camera',
     name: 'Tamrielic 3x3 Spatial Engine',
     category: 'WEB APPS',
-    weight: '1.8',
+    weight: 1.8,
     value: '2,400',
     tier: 'EBONY RELIC',
     emblemType: 'compass',
@@ -39,7 +20,93 @@ export const INVENTORY_PROJECTS = [
     ],
     stats: { performance: 100, scale: 88, complexity: 90 },
     demoUrl: '#demo-spatial',
-    repoUrl: 'https://github.com/SaitarunPatel/personal-dev-portfolio'
+    disableDemo: false,
+    repoUrl: 'https://github.com/SaitarunPatel/personal-dev-portfolio',
+    disableRepo: false
+  },
+  {
+    id: 'glyph-scribe',
+    name: 'GlyphScribe Optical Digitizer',
+    category: 'SYSTEMS',
+    weight: 2.4,
+    value: '1,950',
+    tier: 'ELVEN SCROLL',
+    emblemType: 'crystal',
+    lore: 'An optical transcription artifact forged in Python to decipher physical parchment into clean digital script. Channels a custom text classifier fine-tuned on open-source corpora to parse photographed documents and bind the extracted runes into portable text files.',
+    enchantments: [
+      'Fortify Python Vision & Classification +88',
+      'Fine-Tuned Open-Source Corpus Lore',
+      'Photographed Page Capture Ward',
+      'Clean Plain-Text Scroll Export'
+    ],
+    stats: { performance: 82, scale: 78, complexity: 85 },
+    demoUrl: '#demo-glyphscribe',
+    disableDemo: true,
+    repoUrl: 'https://github.com/SaitarunPatel/BE-Project',
+    disableRepo: false
+  },
+  {
+    id: 'aether-wing',
+    name: 'AetherWing Modular Drone',
+    category: 'SYSTEMS',
+    weight: 3.6,
+    value: '2,350',
+    tier: 'DWARVEN AUTOMATON',
+    emblemType: 'gear',
+    lore: 'An open-source Arduino-driven micro-drone blueprint engineered for modular payloads and rapid field swapping. Built to carry up to a 1 kg payload while letting you hotswap camera, network, battery, and propulsion modules without re-forging the core frame.',
+    enchantments: [
+      'Fortify Arduino Flight & Payload Rig +88',
+      'Modular Camera, Comms & Power Bays',
+      '1 kg Lift & Swappable Thrust Nodes',
+      'Open-Source Field Schematic'
+    ],
+    stats: { performance: 84, scale: 82, complexity: 92 },
+    demoUrl: '#demo-aetherwing',
+    disableDemo: true,
+    repoUrl: 'IN-DEVELOPMENT',
+    disableRepo: true,
+  },
+  {
+    id: 'chronicle-board',
+    name: 'ChronicleFlow React Kanban',
+    category: 'WEB APPS',
+    weight: '2.9',
+    value: '2,250',
+    tier: 'GLASS ARTIFACT',
+    emblemType: 'shield',
+    lore: 'A multi-tenant, role-based Kanban realm forged in React, Node.js, and MongoDB. Enforces hierarchical access across Root, Admin, Product Owner, and Developer ranks while tracking tickets across structured workflow swimlanes.',
+    enchantments: [
+      'Fortify React & Redux State Flow +90',
+      'Hierarchical RBAC Ward (Root to Dev)',
+      'Swimlane Ticket & Sprint Tracking',
+      'Node.js & MongoDB Realm Persistence'
+    ],
+    stats: { performance: 88, scale: 86, complexity: 87 },
+    demoUrl: '#demo-chronicleflow',
+    disableDemo: true,
+    repoUrl: 'IN-DEVELOPMENT',
+    disableRepo: true,
+  },
+  {
+    id: 'sentinel-eye',
+    name: 'SentinelEye Motion Watcher',
+    category: 'SYSTEMS',
+    weight: 2.1,
+    value: '1,850',
+    tier: 'DWARVEN LENS',
+    emblemType: 'compass',
+    lore: 'An automated vigilance construct forged in Python and OpenCV that monitors live webcam feeds and recorded video streams for movement. The moment an intruder disturbs the frame, the lens awakens to capture and archive the motion segment to local storage.',
+    enchantments: [
+      'Fortify OpenCV Frame Differencing +86',
+      'Real-Time Stream & File Vigilance',
+      'Automated Motion Segment Archival',
+      'Low-Overhead Frame Contour Detection'
+    ],
+    stats: { performance: 85, scale: 76, complexity: 80 },
+    demoUrl: '#demo-sentinel',
+    disableDemo: true,
+    repoUrl: 'https://github.com/SaitarunPatel/Security-camera-system',
+    disableRepo: false,
   },
   // {
   //   id: 'aegis-kanban',
