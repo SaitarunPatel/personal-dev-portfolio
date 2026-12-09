@@ -12,6 +12,7 @@
   "dependencies": {
     "@tabler/icons-react": "^3.55.0",
     "@tailwindcss/vite": "^4.3.5",
+    "gh-pages": "^6.3.0",
     "lucide-react": "^1.88.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
