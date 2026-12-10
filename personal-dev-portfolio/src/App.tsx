@@ -191,8 +191,8 @@ function App() {
 
   return (
     <div
-      onTouchStart={handleTouchStart}
-      onTouchEnd={handleTouchEnd}
+      // onTouchStart={handleTouchStart}
+      // onTouchEnd={handleTouchEnd}
       className="relative w-screen h-screen overflow-hidden bg-[#090b0e] text-[#e5e7eb] select-none font-sans"
     >
       {/* Deep Atmospheric Midnight Gradient + Cosmic Nebula Layer */}
