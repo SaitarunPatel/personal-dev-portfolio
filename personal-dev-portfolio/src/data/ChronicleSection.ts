@@ -16,7 +16,7 @@ export const CHRONICLE_SECTIONS = {
       {
         title: 'Senior Frontend & Systems Developer',
         guild: 'Infosys • Remote / Hyderabad',
-        era: 'OCT 2024 — PRESENT (ACTIVE QUEST)',
+        era: 'OCT 2021 — PRESENT (ACTIVE QUEST)',
         summary: 'Commanding end-to-end frontend architecture and UI delivery for enterprise inventory, supply chain, and operational platforms.',
         objectives: [
           'Architected and deployed multiple complex Angular applications across inventory management, supply chain, and operational domains.',
