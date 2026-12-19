@@ -153,7 +153,7 @@ export function LeftProjects(
                 <div className="mt-4 pt-3 border-t border-[#374151] flex items-center justify-between text-[11px] font-skyrim-serif tracking-[0.18em] text-[#9ca3af]">
                   <span>ARTIFACTS FORGED: {INVENTORY_PROJECTS.length}</span>
                   <span>
-                    CARRY WEIGHT <span className="text-[#e5e7eb]">6.3 / 350</span>
+                    CARRY WEIGHT <span className="text-[#e5e7eb]">12.8 / 350</span>
                   </span>
                 </div>
               </div>
